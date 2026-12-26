@@ -12,9 +12,10 @@ function About() {
         <div className="about__visual">
 
           <img
-            src="/images/about-al-dente.jpg"
+            src="/images/about-al-dente.avif"
             alt="Ambiente moderno e acolhedor da clínica Al Dente"
             className="about__image"
+            loading="lazy"
           />
         </div>
 

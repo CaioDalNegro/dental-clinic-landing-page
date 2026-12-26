@@ -8,48 +8,48 @@ const treatments = [
     name: "Clínica Geral",
     description:
       "Cuidados essenciais para manter sua saúde bucal em dia, com prevenção e acompanhamento.",
-    image: "/images/treatments/clinica-geral.jpg",
-    alt: "Dentista realizando exame odontológico",
+    image: "/images/treatments/clinica-geral.svg",
+    alt: "Ilustração de um dente e um espelho odontológico",
   },
   {
     id: 2,
     name: "Ortodontia",
     description:
       "Tratamentos para alinhamento dentário e correção da mordida.",
-    image: "/images/treatments/ortodontia.jpg",
-    alt: "Detalhe de tratamento ortodôntico",
+    image: "/images/treatments/ortodontia.svg",
+    alt: "Ilustração de dentes com aparelho ortodôntico",
   },
   {
     id: 3,
     name: "Clareamento Dental",
     description:
       "Procedimentos odontológicos voltados à estética e luminosidade do sorriso.",
-    image: "/images/treatments/clareamento.jpg",
-    alt: "Procedimento profissional de clareamento dental",
+    image: "/images/treatments/clareamento.svg",
+    alt: "Ilustração de um dente branco e brilhante",
   },
   {
     id: 4,
     name: "Implantodontia",
     description:
       "Soluções para reabilitação oral e reposição de dentes ausentes.",
-    image: "/images/treatments/implantodontia.jpg",
-    alt: "Procedimento odontológico de implantodontia",
+    image: "/images/treatments/implantodontia.svg",
+    alt: "Ilustração de um implante dentário",
   },
   {
     id: 5,
     name: "Estética Odontológica",
     description:
       "Cuidados voltados à harmonia, estética e naturalidade do sorriso.",
-    image: "/images/treatments/estetica.jpg",
-    alt: "Resultado estético de tratamento odontológico",
+    image: "/images/treatments/estetica.svg",
+    alt: "Ilustração de um sorriso",
   },
   {
     id: 6,
     name: "Odontopediatria",
     description:
       "Acompanhamento e cuidados odontológicos dedicados à saúde bucal infantil.",
-    image: "/images/treatments/odontopediatria.jpg",
-    alt: "Atendimento odontológico infantil",
+    image: "/images/treatments/odontopediatria.svg",
+    alt: "Ilustração de um dente sorridente",
   },
 ];
 
@@ -113,7 +113,7 @@ function Treatments() {
                   className="treatment-card__link"
                   aria-label={`Agendar avaliação para ${treatment.name}`}
                 >
-                  Saiba mais
+                  Agendar avaliação
                   <ArrowUpRight size={17} />
                 </a>
 

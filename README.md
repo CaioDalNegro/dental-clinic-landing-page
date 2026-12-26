@@ -1,16 +1,24 @@
-# React + Vite
+# Al Dente | Landing page para clínica odontológica
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Landing page responsiva feita com React e Vite.
 
-Currently, two official plugins are available:
+## Como rodar
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev      # ambiente de desenvolvimento
+npm run lint     # verificação do código
+npm run build    # gera a versão de produção em dist/
+npm run preview  # visualiza a versão de produção
+```
 
-## React Compiler
+## Antes de publicar
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Os dados atuais são de exemplo. Substitua:
 
-## Expanding the ESLint configuration
+- **Telefone, WhatsApp, endereço, horário e responsável técnico:** `src/config/clinic.js`
+- **Equipe:** `src/sections/Team/Team.jsx`
+- **Depoimentos:** `src/sections/Testimonials/Testimonials.jsx`
+- **Imagens dos tratamentos (opcional):** `public/images/treatments/`, com os caminhos definidos em `src/sections/Treatments/Treatments.jsx`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+O formulário de contato não usa servidor: ele abre o WhatsApp da clínica com a mensagem preenchida, e o visitante confirma o envio por lá.

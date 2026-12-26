@@ -1,0 +1,149 @@
+.team {
+  padding: 110px 0;
+  background-color: #F5F0E8;
+}
+
+.team__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  text-align: center;
+}
+
+/* Cabeçalho da seção */
+
+.team__eyebrow {
+  display: block;
+  margin-bottom: 16px;
+
+  color: #89805F;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.team__title {
+  margin-bottom: 18px;
+
+  color: #363A2D;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.team__title span {
+  color: #A88A69;
+}
+
+.team__description {
+  max-width: 550px;
+  margin: 0 auto;
+
+  color: #77766C;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Cards */
+
+.team__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+
+  margin-top: 55px;
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 36px 26px;
+
+  background-color: #FBF9F5;
+  border: 1px solid #EAE4D9;
+  border-radius: 5px;
+}
+
+.team-card__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 104px;
+  height: 104px;
+  margin-bottom: 22px;
+
+  background-color: #E9E2D6;
+  border-radius: 50%;
+
+  color: #89805F;
+}
+
+.team-card__name {
+  margin-bottom: 6px;
+
+  color: #363A2D;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.team-card__specialty {
+  margin-bottom: 16px;
+
+  color: #89805F;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.team-card__description {
+  margin-bottom: 18px;
+
+  color: #77766C;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.team-card__registration {
+  margin-top: auto;
+
+  color: #77766C;
+  font-size: 12px;
+}
+
+/* Aviso demonstrativo */
+
+.team__disclaimer {
+  display: block;
+  margin-top: 35px;
+
+  color: #77766C;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+/* Responsividade */
+
+@media (max-width: 1024px) {
+  .team {
+    padding: 85px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .team {
+    padding: 65px 0;
+  }
+
+  .team__container {
+    padding: 0 20px;
+  }
+
+  .team__grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 35px;
+  }
+}

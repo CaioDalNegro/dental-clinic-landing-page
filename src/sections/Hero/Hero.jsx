@@ -9,9 +9,10 @@ function Hero() {
 
       <div className="hero__background">
         <img
-          src="/images/hero-al-dente.png"
+          src="/images/hero-al-dente.webp"
           alt="Paciente recebendo atendimento odontológico"
           className="hero__image"
+          fetchPriority="high"
         />
       </div>
 
