@@ -7,21 +7,21 @@ const team = [
     id: 1,
     name: "Profissional 01",
     specialty: "Clínica Geral e Estética",
-    registration: "CRO-SP 00000",
+    registration: "CRO-SP 00000 (ilustrativo)",
     description: "Prevenção, restaurações e planejamento do sorriso.",
   },
   {
     id: 2,
     name: "Profissional 02",
     specialty: "Ortodontia e Odontopediatria",
-    registration: "CRO-SP 00000",
+    registration: "CRO-SP 00000 (ilustrativo)",
     description: "Alinhamento dentário e cuidado com os pequenos.",
   },
   {
     id: 3,
     name: "Profissional 03",
     specialty: "Implantodontia",
-    registration: "CRO-SP 00000",
+    registration: "CRO-SP 00000 (ilustrativo)",
     description: "Reabilitação oral e reposição de dentes ausentes.",
   },
 ];
@@ -57,7 +57,7 @@ function Team() {
         </div>
 
         <span className="team__disclaimer">
-          Conteúdo demonstrativo — equipe fictícia.
+          Conteúdo demonstrativo — equipe e registros CRO fictícios.
         </span>
       </div>
     </section>

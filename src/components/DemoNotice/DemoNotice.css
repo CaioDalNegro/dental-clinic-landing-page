@@ -1,0 +1,19 @@
+/* Aviso fixo no topo, acima do cabeçalho */
+.demo-notice {
+  position: sticky;
+  top: 0;
+  z-index: 101;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: var(--demo-notice-height);
+  padding: 0 12px;
+
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+
+  font-size: 12px;
+  white-space: nowrap;
+}

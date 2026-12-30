@@ -44,6 +44,10 @@ function Footer() {
           reservados.
         </p>
         <p>Responsável técnico: {clinic.technicalManager}</p>
+        <p className="footer__demo">
+          Site de demonstração: a clínica é fictícia. Equipe, registros CRO,
+          endereço, horários e depoimentos são ilustrativos.
+        </p>
       </div>
     </footer>
   );

@@ -66,6 +66,10 @@
   font-size: 12px;
 }
 
+.footer__demo {
+  flex-basis: 100%;
+}
+
 @media (max-width: 768px) {
   .footer {
     padding: 55px 20px 24px;

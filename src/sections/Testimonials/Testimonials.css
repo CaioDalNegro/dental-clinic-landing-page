@@ -124,14 +124,20 @@
   font-size: 12px;
 }
 
+.testimonial-card__demo {
+  color: #55564E;
+  font-size: 12px;
+  font-weight: 600;
+}
+
 /* Aviso demonstrativo */
 
 .testimonials__disclaimer {
   display: block;
   margin-top: 35px;
 
-  color: #99958C;
-  font-size: 11px;
+  color: #77766C;
+  font-size: 13px;
   letter-spacing: 0.5px;
 }
 

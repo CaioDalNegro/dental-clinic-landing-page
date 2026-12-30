@@ -64,6 +64,17 @@
   line-height: 1.6;
 }
 
+/* Aviso demonstrativo */
+
+.contact__demo {
+  max-width: 440px;
+  margin-top: 25px;
+
+  color: #77766C;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
 /* Formulário */
 
 .contact__form-wrapper {

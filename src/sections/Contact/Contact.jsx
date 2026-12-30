@@ -69,6 +69,11 @@ function Contact() {
               <p>{clinic.hours}</p>
             </div>
           </div>
+
+          <p className="contact__demo">
+            Endereço e horário ilustrativos. O telefone e o WhatsApp são do
+            desenvolvedor deste site.
+          </p>
         </div>
 
         <div className="contact__form-wrapper">

@@ -60,6 +60,10 @@ function Testimonials() {
                   <span className="testimonial-card__treatment">
                     {testimonial.treatment}
                   </span>
+
+                  <span className="testimonial-card__demo">
+                    Depoimento fictício
+                  </span>
                 </div>
               </div>
             </article>
@@ -67,7 +71,8 @@ function Testimonials() {
         </div>
 
         <span className="testimonials__disclaimer">
-          Conteúdo demonstrativo — depoimentos fictícios.
+          Conteúdo demonstrativo — depoimentos fictícios, não são avaliações de
+          pacientes reais.
         </span>
       </div>
     </section>
