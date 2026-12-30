@@ -48,6 +48,16 @@ function Footer() {
           Site de demonstração: a clínica é fictícia. Equipe, registros CRO,
           endereço, horários e depoimentos são ilustrativos.
         </p>
+        <p className="footer__credit">
+          Desenvolvido por{" "}
+          <a
+            href="https://caiodalnegro.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Caio Dal Negro
+          </a>
+        </p>
       </div>
     </footer>
   );

@@ -66,8 +66,14 @@
   font-size: 12px;
 }
 
-.footer__demo {
+.footer__demo,
+.footer__credit {
   flex-basis: 100%;
+}
+
+.footer__credit a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 @media (max-width: 768px) {
